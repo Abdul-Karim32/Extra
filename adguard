@@ -1,0 +1,41 @@
+--- 1st way ---
+in settings: Network and internet ➔ Advance network setting ➔  Wi-Fi ➔  View additional properties ➔  Edit ➔  DNS server assignment ➔  Edit ➔ 
+             IPv4 : on
+             Prefered dns : 94.140.14.14
+             DNS over HTTPS : on(manual template)
+             DNS over HTTPS template : https://dns.adguard-dns.com/dns-query
+             Fallback to plaintext : Off 
+             Alternative dns : 94.140.15.15
+             DNS over HTTPS : on(manual template)
+             DNS over HTTPS template : https://dns.adguard-dns.com/dns-query
+             Fallback to plaintext : Off (Whether Windows will fall back to using standard, unencrypted DNS if Encrypted DNS (DoH) fails to work for any reason.)
+
+--- 2nd way ---
+controll pannel: Go to Start menu → Control Panel.
+                1. Select Network and Internet.
+                2. Click Network and Sharing Center.
+                3. In the left panel, select Change Adapter Settings.
+                4. Click the Wi-Fi network to which you are connected.
+                5. In the option bar, select Change settings of this connection. If the option is hidden, click the chevron icon.
+                6. Alternatively, right-click the connection icon and select Properties.
+                7. Select Internet Protocol Version 4 (TCP/IPv4).
+                8. Click Properties.
+                9. Select Use the following DNS server addresses.
+                10. Enter the addresses of one of the servers below as Preferred DNS server and Alternate DNS server.
+          Default servers (AdGuard DNS will block ads and trackers.)
+          94.140.14.14, alternative 94.140.15.15
+          Non-filtering servers (AdGuard DNS will not block ads, trackers, or any other DNS requests.)
+          94.140.14.140, alternative 94.140.14.141
+          Family protection servers AdGuard DNS will block ads, trackers, adult content, and enable Safe Search and Safe Mode, where possible.)
+          94.140.14.15, alternative 94.140.15.16
+        
+          Select Internet Protocol Version 6 (TCP/IPv6) and click Properties.
+         
+          Select Use the following DNS server addresses.
+          Enter the addresses of one of the servers below as Preferred DNS server and Alternate DNS server.
+          Default servers (AdGuard DNS will block ads and trackers.)
+          2a10:50c0::ad1:ff,  alternative  2a10:50c0::ad2:ff
+          Non-filtering servers (AdGuard DNS will not block ads, trackers, or any other DNS requests.)
+          2a10:50c0::1:ff,  alternative  2a10:50c0::2:ff
+          Family protection servers (AdGuard DNS will block ads, trackers, adult content, and enable Safe Search and Safe Mode, where possible.)
+          2a10:50c0::bad1:ff,  alternative  2a10:50c0::bad2:ff
